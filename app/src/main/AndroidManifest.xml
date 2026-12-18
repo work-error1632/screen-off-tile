@@ -3,7 +3,7 @@
 
     <application
         android:allowBackup="false"
-        android:icon="@drawable/ic_screen_off"
+        android:icon="@drawable/ic_lock"
         android:label="Screen Off"
         android:theme="@android:style/Theme.DeviceDefault.DayNight">
 
@@ -33,7 +33,7 @@
         <service
             android:name=".ScreenOffTileService"
             android:exported="true"
-            android:icon="@drawable/ic_screen_off"
+            android:icon="@drawable/ic_lock"
             android:label="Screen Off"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
