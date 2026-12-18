@@ -35,9 +35,9 @@ app/build/outputs/apk/debug/app-debug.apk
 
 ## Download from GitHub Actions
 
-The **Build Screen Off APK** workflow runs on pushes to `main` or `master`, and can also be started manually from the repository's **Actions** tab. Download the **ScreenOff-APK** artifact from a successful run.
+The **Build Screen Off APK** workflow runs on pushes to `main` or `master`, and can also be started manually from the repository's **Actions** tab. Download the **ScreenOff-APK** artifact from a successful run. Pushing a version tag such as `v1.0` also creates a GitHub Release and attaches the debug APK.
 
-The workflow produces a debug APK for testing and direct installation; it is not a Play Store release build.
+The workflow produces a debug-signed APK for testing and direct installation; it is not a Play Store release build. Debug signing keys may differ between builds, so a later APK might not install as an update over an earlier one.
 
 ## License
 
