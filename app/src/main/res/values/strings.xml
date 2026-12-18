@@ -1,0 +1,3 @@
+<resources>
+    <string name="screen_off_admin_description">Locks the screen when the Quick Settings tile is tapped.</string>
+</resources>
